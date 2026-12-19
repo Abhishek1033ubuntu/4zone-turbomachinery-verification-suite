@@ -1,0 +1,5 @@
+zone,candidate,regime,union_pass_pct,p5_gap_m,aux_check,aux_val,verdict,data_status,lmp_status
+Aviation_Compressor,M1_HiStrength_Ni_Upgrade,transient_high_T_LMP,99.96,0.0032,lmp_margin_kK,3.69,PROVISIONAL_OK,PROVISIONAL_SUITE_PROXY,LMP_PROXY_UNVERIFIED
+Industrial_Process,POC_Seed_CO2_Base,sustained_soak_LMP,99.56,0.0034,lmp_margin_kK,5.69,PROVISIONAL_OK,POC_SEED_T_PLACEHOLDER,LMP_PROXY_UNVERIFIED
+Cryo_Supercritical,POC_Seed_sCO2_Base,near_dome_density_dp,99.92,0.0035,dp_p95_ratio,0.0141,PROVISIONAL_OK,POC_SEED_T_PLACEHOLDER,NOT_APPLICABLE
+Precision_Spindle,POC_Seed_Purge_Base,low_T_runout_clearance,99.16,0.0021,ped_floor_p05,1.037,PROVISIONAL_OK,POC_SEED_T_PLACEHOLDER,NOT_APPLICABLE
