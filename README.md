@@ -5,7 +5,8 @@
 ![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-green?logo=orcid)
 ![Python: 3.x](https://img.shields.io/badge/Python-3.x%20(Google%20Colab)-3776AB?logo=python&logoColor=white)
 ![Built with Google Gemini](https://img.shields.io/badge/AI%20Collaboration-Google%20Gemini%20Agentic%20AI-4285F4?logo=google)
-![Monte Carlo: n=5000](https://img.shields.io/badge/Monte%20Carlo-n%3D5000%20(rho%3D--0.60)-informational)
+![Monte Carlo: n=5000](https://img.shields.io/badge/Monte%20Carlo-n%3D5000%20(rho%3D--0.60)-informational)  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25426281-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25426281)  
 
 **Application-specific in-silico Reduced-Order Model (ROM), Larson-Miller Parameter (LMP), and curve-parity verification suite for non-touch low-clearance turbomachinery rotor-stator rub and whirl instability mitigation (`HYP-FIN-NARROW-01` + `HYP-FIN-DUCT-01`).**
 
