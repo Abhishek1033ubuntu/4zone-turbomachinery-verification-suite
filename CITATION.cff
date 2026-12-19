@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software or verification suite, please cite it as below."
+title: "4zone-turbomachinery-verification-suite"
+version: "1.0.0-provisional"
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/Abhishek1033ubuntu/4zone-turbomachinery-verification-suite"
+abstract: >
+  Application-specific in-silico reduced-order model (ROM), Larson-Miller
+  parameter (LMP), and curve-parity verification suite across Aviation
+  Compressor, Industrial Process, Cryo Supercritical, and Precision Spindle
+  turbomachinery regimes. All results remain PROVISIONAL_ONLY pending
+  accredited alloy datasheet promotion.
+authors:
+  - given-names: Abhishek
+    family-names: Singh
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+    email: "abhishek1033@gmail.com"
+keywords:
+  - turbomachinery
+  - monte-carlo-rom
+  - larson-miller
+  - tip-clearance
+  - material-qualification
+  - in-silico-verification
+contact:
+  - email: "abhishek.s@live.in"
+    name: "Abhishek Singh"
