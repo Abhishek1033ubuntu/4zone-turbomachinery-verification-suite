@@ -1,0 +1,23 @@
+# Python & Colab artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+.config/
+sample_data/
+
+# Virtual environments & build outputs
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local temporary staging zips (keep curated release archive in artifacts/ if intended)
+*.tmp
+*.bak
