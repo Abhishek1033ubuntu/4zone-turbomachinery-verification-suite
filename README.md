@@ -175,4 +175,5 @@ The engineering regimes, tip-clearance dynamics, dense-phase sCO2 aerodynamics, 
 * **GitHub:** [Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu)
 * **AI Collaboration Attribution:** This verification suite, Monte Carlo workflow structuring, Larson-Miller screening script suite, and schematic generation were developed in human-in-the-loop collaboration with **Google Gemini Agentic AI**.
 * **Support Open Science:** [PayPal](https://www.paypal.me/Abhishek1033ubuntu)
-* **License:** MIT License — Copyright (c) 2026 Abhishek Singh
+* **License:** MIT License — Copyright (c) 2026 Abhishek Singh | UIDAI: 9414 9122 9013
+
